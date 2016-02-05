@@ -8,3 +8,5 @@ Table of contents
 * [Cookbook of Tips and Tricks](https://github.com/indiajoe/OpticalPhotoSpecPipeline/wiki/Cookbook-of-Tips-and-Tricks)
 * [FAQ](https://github.com/indiajoe/OpticalPhotoSpecPipeline/wiki/FAQ)
 
+* [How to Add New Instrument](https://github.com/indiajoe/OpticalPhotoSpecPipeline/wiki/How-to-add-new-instrument)
+
